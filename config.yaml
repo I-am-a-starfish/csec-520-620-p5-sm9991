@@ -21,7 +21,7 @@ rbf:                      # Task 2
 
 one_class:                # Task 3
   nu: [0.01, 0.05, 0.1]
-  chosen_nu: 0.05         # the run you report as "the" one-class model; set it after you see the results
+  chosen_nu: 0.1         # the run you report as "the" one-class model; set it after you see the results
 
 n_jobs: -1                # CPU cores for the grid search (-1 = all)
 

@@ -3,7 +3,11 @@
 .PHONY: help setup reproduce smoke test lint check clean
 
 VENV := .venv
-PY := $(VENV)/bin/python
+ifeq ($(OS),Windows_NT)
+    PY := .venv\Scripts\python.exe
+else
+    PY := .venv/bin/python
+endif
 
 help:
 	@echo "make setup      - create .venv and install requirements"
